@@ -1,0 +1,17 @@
+This project analyzes restaurant order data to uncover insights into customer behavior, menu performance, and overall sales trends using SQL. The dataset includes information on orders, order dates and times, menu items, categories, prices, and quantities sold.
+
+Using structured SQL queries, I explored key business questions such as:
+
+Total revenue and number of orders over time
+
+Best-selling and least-performing menu items
+
+Sales performance by food category
+
+Peak ordering hours and busiest days
+
+Average order value and item popularity
+
+The project demonstrates my ability to write efficient SQL queries using JOINs, GROUP BY, ORDER BY, subqueries, and aggregate functions to transform raw transactional data into actionable insights. The results can help restaurant owners optimize menu offerings, pricing strategies, and staffing decisions based on data-driven evidence.
+
+This analysis highlights my practical SQL skills and my ability to apply data analysis techniques to real-world business problems.
